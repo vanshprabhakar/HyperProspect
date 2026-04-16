@@ -1,0 +1,41 @@
+sales-intelligence-platform/
+├── index.html
+├── package.json
+├── vite.config.js
+├── tailwind.config.js
+├── postcss.config.js
+├── .gitignore
+├── .env.example
+├── README.md
+├── PROJECT_SUMMARY.md
+│
+└── src/
+    ├── main.jsx
+    ├── App.jsx
+    ├── index.css
+    │
+    ├── components/
+    │   ├── Sidebar.jsx
+    │   ├── Layout.jsx
+    │   ├── Header.jsx
+    │   ├── SearchBar.jsx
+    │   ├── SectionCard.jsx
+    │   ├── SignalCard.jsx
+    │   ├── ScoreBadge.jsx
+    │   ├── EmailEditor.jsx
+    │   ├── ClientImpactCard.jsx
+    │   ├── LoadingSpinner.jsx
+    │   └── ErrorMessage.jsx
+    │
+    ├── pages/
+    │   ├── Dashboard.jsx
+    │   ├── ProspectSearch.jsx
+    │   ├── ProspectProfile.jsx
+    │   ├── Alerts.jsx
+    │   └── ClientIntelligence.jsx
+    │
+    ├── utils/
+    │   └── api.js
+    │
+    └── hooks/
+        └── useApi.js

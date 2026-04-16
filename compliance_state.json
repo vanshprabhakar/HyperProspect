@@ -1,0 +1,44 @@
+{
+  "last_updated": "2026-04-16T21:57:57.473299",
+  "rules": [
+    {
+      "id": "RBI_2024_KYC",
+      "name": "RBI Enhanced KYC Guidelines 2024",
+      "industry": "fintech",
+      "description": "Enhanced KYC rules requiring stronger verification including liveness detection",
+      "effective_date": "2024-06-01",
+      "severity": "critical",
+      "required_actions": [
+        "Implement liveness detection",
+        "Update KYC workflow"
+      ],
+      "last_updated": "2024-03-15"
+    },
+    {
+      "id": "IRDAI_2024_VERIFY",
+      "name": "IRDAI Customer Verification Update",
+      "industry": "insurance",
+      "description": "Insurance companies must implement face matching for policy issuance",
+      "effective_date": "2024-05-15",
+      "severity": "high",
+      "required_actions": [
+        "Deploy face matching",
+        "Train support staff"
+      ],
+      "last_updated": "2024-02-20"
+    },
+    {
+      "id": "SEBI_2024_DEMAT",
+      "name": "SEBI Demat Account Opening Rules",
+      "industry": "investment",
+      "description": "Enhanced verification for demat account opening - Updated requirements",
+      "effective_date": "2024-07-01",
+      "severity": "critical",
+      "required_actions": [
+        "Multi-factor verification",
+        "Video KYC"
+      ],
+      "last_updated": "2026-04-16T21:57:57.473284"
+    }
+  ]
+}

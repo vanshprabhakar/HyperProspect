@@ -1,0 +1,68 @@
+[
+  {
+    "client": "Razorpay",
+    "impact": "New KYC rules require stronger verification with liveness detection",
+    "recommendation": "Add Liveness Detection",
+    "estimated_mrr_increase": "$4,950"
+  },
+  {
+    "client": "CRED",
+    "impact": "New KYC rules require stronger verification with liveness detection",
+    "recommendation": "Add Liveness Detection",
+    "estimated_mrr_increase": "$3,000"
+  },
+  {
+    "client": "CRED",
+    "impact": "Fintech regulations require enhanced verification standards",
+    "recommendation": "Upgrade to Advanced Compliance Package",
+    "estimated_mrr_increase": "$5,000"
+  },
+  {
+    "client": "PolicyBazaar",
+    "impact": "New KYC rules require stronger verification with liveness detection",
+    "recommendation": "Add Liveness Detection",
+    "estimated_mrr_increase": "$4,950"
+  },
+  {
+    "client": "PolicyBazaar",
+    "impact": "High transaction volume detected - Face matching can improve fraud prevention",
+    "recommendation": "Add Face Match",
+    "estimated_mrr_increase": "$6,600"
+  },
+  {
+    "client": "PolicyBazaar",
+    "impact": "IRDAI requires face matching for policy issuance verification",
+    "recommendation": "Add Face Match",
+    "estimated_mrr_increase": "$6,600"
+  },
+  {
+    "client": "Paytm",
+    "impact": "High transaction volume detected - Face matching can improve fraud prevention",
+    "recommendation": "Add Face Match",
+    "estimated_mrr_increase": "$7,800"
+  },
+  {
+    "client": "Paytm",
+    "impact": "Enterprise clients benefit from complete verification suite",
+    "recommendation": "Add Face Match for complete coverage",
+    "estimated_mrr_increase": "$15,600"
+  },
+  {
+    "client": "BankBazaar",
+    "impact": "New KYC rules require stronger verification with liveness detection",
+    "recommendation": "Add Liveness Detection",
+    "estimated_mrr_increase": "$1,500"
+  },
+  {
+    "client": "BankBazaar",
+    "impact": "Fintech regulations require enhanced verification standards",
+    "recommendation": "Upgrade to Advanced Compliance Package",
+    "estimated_mrr_increase": "$2,500"
+  },
+  {
+    "client": "Acko",
+    "impact": "New KYC rules require stronger verification with liveness detection",
+    "recommendation": "Add Liveness Detection",
+    "estimated_mrr_increase": "$3,000"
+  }
+]

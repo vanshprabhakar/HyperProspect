@@ -1,0 +1,11 @@
+[
+  {
+    "change": "Updated SEBI Demat Account Opening Rules",
+    "industry": "investment",
+    "impact": "Enhanced verification for demat account opening (description updated, severity changed to high)",
+    "type": "updated",
+    "severity": "high",
+    "effective_date": "2024-07-01",
+    "previous_value": "Enhanced verification for demat account opening - Updated requirements"
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "client": "Razorpay",
+    "compliance_change": "Updated RBI Enhanced KYC Guidelines 2024",
+    "required_action": "Implement Liveness Detection",
+    "deadline": "2024-06-01",
+    "priority": "critical"
+  },
+  {
+    "client": "CRED",
+    "compliance_change": "Updated RBI Enhanced KYC Guidelines 2024",
+    "required_action": "Implement Liveness Detection",
+    "deadline": "2024-06-01",
+    "priority": "critical"
+  },
+  {
+    "client": "BankBazaar",
+    "compliance_change": "Updated RBI Enhanced KYC Guidelines 2024",
+    "required_action": "Implement Liveness Detection",
+    "deadline": "2024-06-01",
+    "priority": "critical"
+  }
+]

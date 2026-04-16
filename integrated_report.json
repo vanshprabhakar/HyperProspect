@@ -1,0 +1,71 @@
+{
+  "compliance_updates": {
+    "total_changes": 2,
+    "new_rules": 0,
+    "updated_rules": 1,
+    "changes": [
+      {
+        "change": "Removed MCA Director KYC Requirements",
+        "industry": "fintech",
+        "impact": "Rule MCA Director KYC Requirements is no longer applicable",
+        "severity": "low"
+      },
+      {
+        "change": "Updated RBI Enhanced KYC Guidelines 2024",
+        "industry": "fintech",
+        "impact": "Enhanced KYC rules requiring stronger verification including liveness detection - Updated requirements (description updated)",
+        "severity": "critical"
+      }
+    ]
+  },
+  "client_impact": {
+    "total_clients": 7,
+    "impacted_clients": 6,
+    "total_recommendations": 11,
+    "potential_mrr_increase": 61500,
+    "high_priority_actions": [
+      {
+        "client": "Razorpay",
+        "recommendation": "Add Liveness Detection",
+        "impact": "New KYC rules require stronger verification with liveness detection",
+        "mrr_increase": "$4,950"
+      },
+      {
+        "client": "CRED",
+        "recommendation": "Upgrade to Advanced Compliance Package",
+        "impact": "Fintech regulations require enhanced verification standards",
+        "mrr_increase": "$5,000"
+      },
+      {
+        "client": "PolicyBazaar",
+        "recommendation": "Add Liveness Detection",
+        "impact": "New KYC rules require stronger verification with liveness detection",
+        "mrr_increase": "$4,950"
+      },
+      {
+        "client": "PolicyBazaar",
+        "recommendation": "Add Face Match",
+        "impact": "High transaction volume detected - Face matching can improve fraud prevention",
+        "mrr_increase": "$6,600"
+      },
+      {
+        "client": "PolicyBazaar",
+        "recommendation": "Add Face Match",
+        "impact": "IRDAI requires face matching for policy issuance verification",
+        "mrr_increase": "$6,600"
+      },
+      {
+        "client": "Paytm",
+        "recommendation": "Add Face Match",
+        "impact": "High transaction volume detected - Face matching can improve fraud prevention",
+        "mrr_increase": "$7,800"
+      },
+      {
+        "client": "BankBazaar",
+        "recommendation": "Upgrade to Advanced Compliance Package",
+        "impact": "Fintech regulations require enhanced verification standards",
+        "mrr_increase": "$2,500"
+      }
+    ]
+  }
+}

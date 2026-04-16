@@ -1,0 +1,203 @@
+{
+  "generated_at": "2026-04-16T21:47:00.258701",
+  "summary": {
+    "total_clients": 7,
+    "clients_impacted_by_compliance": 6,
+    "total_recommendations": 11,
+    "total_potential_mrr_increase": "$61,500"
+  },
+  "compliance_impact": [
+    {
+      "client": "Razorpay",
+      "rule": "RBI Enhanced KYC Guidelines 2024",
+      "severity": "critical",
+      "missing_services": [
+        "Liveness"
+      ],
+      "current_compliance": "standard",
+      "description": "New KYC rules require stronger verification including liveness detection"
+    },
+    {
+      "client": "Razorpay",
+      "rule": "SEBI Demat Account Opening Rules",
+      "severity": "high",
+      "missing_services": [
+        "Liveness"
+      ],
+      "current_compliance": "standard",
+      "description": "Enhanced verification for demat account opening"
+    },
+    {
+      "client": "CRED",
+      "rule": "RBI Enhanced KYC Guidelines 2024",
+      "severity": "critical",
+      "missing_services": [
+        "Liveness"
+      ],
+      "current_compliance": "basic",
+      "description": "New KYC rules require stronger verification including liveness detection"
+    },
+    {
+      "client": "CRED",
+      "rule": "SEBI Demat Account Opening Rules",
+      "severity": "high",
+      "missing_services": [
+        "Liveness",
+        "Face Match"
+      ],
+      "current_compliance": "basic",
+      "description": "Enhanced verification for demat account opening"
+    },
+    {
+      "client": "PolicyBazaar",
+      "rule": "RBI Enhanced KYC Guidelines 2024",
+      "severity": "critical",
+      "missing_services": [
+        "Liveness"
+      ],
+      "current_compliance": "standard",
+      "description": "New KYC rules require stronger verification including liveness detection"
+    },
+    {
+      "client": "PolicyBazaar",
+      "rule": "IRDAI Customer Verification Update",
+      "severity": "high",
+      "missing_services": [
+        "Face Match"
+      ],
+      "current_compliance": "standard",
+      "description": "Insurance companies must implement face matching for policy issuance"
+    },
+    {
+      "client": "Paytm",
+      "rule": "SEBI Demat Account Opening Rules",
+      "severity": "high",
+      "missing_services": [
+        "Face Match"
+      ],
+      "current_compliance": "advanced",
+      "description": "Enhanced verification for demat account opening"
+    },
+    {
+      "client": "BankBazaar",
+      "rule": "RBI Enhanced KYC Guidelines 2024",
+      "severity": "critical",
+      "missing_services": [
+        "Liveness"
+      ],
+      "current_compliance": "basic",
+      "description": "New KYC rules require stronger verification including liveness detection"
+    },
+    {
+      "client": "BankBazaar",
+      "rule": "SEBI Demat Account Opening Rules",
+      "severity": "high",
+      "missing_services": [
+        "Liveness",
+        "Face Match"
+      ],
+      "current_compliance": "basic",
+      "description": "Enhanced verification for demat account opening"
+    },
+    {
+      "client": "Acko",
+      "rule": "RBI Enhanced KYC Guidelines 2024",
+      "severity": "critical",
+      "missing_services": [
+        "Liveness"
+      ],
+      "current_compliance": "standard",
+      "description": "New KYC rules require stronger verification including liveness detection"
+    }
+  ],
+  "upsell_recommendations": [
+    {
+      "client": "Razorpay",
+      "impact": "New KYC rules require stronger verification with liveness detection",
+      "recommendation": "Add Liveness Detection",
+      "estimated_mrr_increase": "$4,950",
+      "priority": "high",
+      "reasoning": "Client uses OCR but lacks liveness verification, required by RBI guidelines"
+    },
+    {
+      "client": "CRED",
+      "impact": "New KYC rules require stronger verification with liveness detection",
+      "recommendation": "Add Liveness Detection",
+      "estimated_mrr_increase": "$3,000",
+      "priority": "medium",
+      "reasoning": "Client uses OCR but lacks liveness verification, required by RBI guidelines"
+    },
+    {
+      "client": "CRED",
+      "impact": "Fintech regulations require enhanced verification standards",
+      "recommendation": "Upgrade to Advanced Compliance Package",
+      "estimated_mrr_increase": "$5,000",
+      "priority": "critical",
+      "reasoning": "Basic compliance insufficient for fintech industry standards"
+    },
+    {
+      "client": "PolicyBazaar",
+      "impact": "New KYC rules require stronger verification with liveness detection",
+      "recommendation": "Add Liveness Detection",
+      "estimated_mrr_increase": "$4,950",
+      "priority": "high",
+      "reasoning": "Client uses OCR but lacks liveness verification, required by RBI guidelines"
+    },
+    {
+      "client": "PolicyBazaar",
+      "impact": "High transaction volume detected - Face matching can improve fraud prevention",
+      "recommendation": "Add Face Match",
+      "estimated_mrr_increase": "$6,600",
+      "priority": "high",
+      "reasoning": "High-volume client would benefit from enhanced security and compliance"
+    },
+    {
+      "client": "PolicyBazaar",
+      "impact": "IRDAI requires face matching for policy issuance verification",
+      "recommendation": "Add Face Match",
+      "estimated_mrr_increase": "$6,600",
+      "priority": "high",
+      "reasoning": "Regulatory requirement for insurance industry"
+    },
+    {
+      "client": "Paytm",
+      "impact": "High transaction volume detected - Face matching can improve fraud prevention",
+      "recommendation": "Add Face Match",
+      "estimated_mrr_increase": "$7,800",
+      "priority": "high",
+      "reasoning": "High-volume client would benefit from enhanced security and compliance"
+    },
+    {
+      "client": "Paytm",
+      "impact": "Enterprise clients benefit from complete verification suite",
+      "recommendation": "Add Face Match for complete coverage",
+      "estimated_mrr_increase": "$15,600",
+      "priority": "medium",
+      "reasoning": "High-value client missing: Face Match"
+    },
+    {
+      "client": "BankBazaar",
+      "impact": "New KYC rules require stronger verification with liveness detection",
+      "recommendation": "Add Liveness Detection",
+      "estimated_mrr_increase": "$1,500",
+      "priority": "medium",
+      "reasoning": "Client uses OCR but lacks liveness verification, required by RBI guidelines"
+    },
+    {
+      "client": "BankBazaar",
+      "impact": "Fintech regulations require enhanced verification standards",
+      "recommendation": "Upgrade to Advanced Compliance Package",
+      "estimated_mrr_increase": "$2,500",
+      "priority": "critical",
+      "reasoning": "Basic compliance insufficient for fintech industry standards"
+    },
+    {
+      "client": "Acko",
+      "impact": "New KYC rules require stronger verification with liveness detection",
+      "recommendation": "Add Liveness Detection",
+      "estimated_mrr_increase": "$3,000",
+      "priority": "medium",
+      "reasoning": "Client uses OCR but lacks liveness verification, required by RBI guidelines"
+    }
+  ]
+}

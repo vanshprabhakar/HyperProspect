@@ -1,0 +1,86 @@
+{
+  "clients": [
+    {
+      "name": "Razorpay",
+      "mrr": 15000,
+      "services": ["OCR", "Face Match"],
+      "industry": "fintech",
+      "volume": "high",
+      "compliance_level": "standard"
+    },
+    {
+      "name": "CRED",
+      "mrr": 8000,
+      "services": ["OCR"],
+      "industry": "fintech",
+      "volume": "medium",
+      "compliance_level": "basic"
+    },
+    {
+      "name": "PhonePe",
+      "mrr": 25000,
+      "services": ["OCR", "Liveness", "Face Match"],
+      "industry": "fintech",
+      "volume": "high",
+      "compliance_level": "advanced"
+    },
+    {
+      "name": "PolicyBazaar",
+      "mrr": 12000,
+      "services": ["OCR"],
+      "industry": "insurance",
+      "volume": "high",
+      "compliance_level": "standard"
+    },
+    {
+      "name": "Paytm",
+      "mrr": 30000,
+      "services": ["OCR", "Liveness"],
+      "industry": "fintech",
+      "volume": "high",
+      "compliance_level": "advanced"
+    },
+    {
+      "name": "BankBazaar",
+      "mrr": 5000,
+      "services": ["OCR"],
+      "industry": "fintech",
+      "volume": "low",
+      "compliance_level": "basic"
+    },
+    {
+      "name": "Acko",
+      "mrr": 7000,
+      "services": ["OCR", "Face Match"],
+      "industry": "insurance",
+      "volume": "medium",
+      "compliance_level": "standard"
+    }
+  ],
+  "compliance_rules": [
+    {
+      "id": "RBI_2024_KYC",
+      "name": "RBI Enhanced KYC Guidelines 2024",
+      "description": "New KYC rules require stronger verification including liveness detection",
+      "affected_industries": ["fintech", "banking", "insurance"],
+      "required_services": ["OCR", "Liveness"],
+      "severity": "critical"
+    },
+    {
+      "id": "IRDAI_2024_VERIFY",
+      "name": "IRDAI Customer Verification Update",
+      "description": "Insurance companies must implement face matching for policy issuance",
+      "affected_industries": ["insurance"],
+      "required_services": ["OCR", "Face Match"],
+      "severity": "high"
+    },
+    {
+      "id": "SEBI_2024_DEMAT",
+      "name": "SEBI Demat Account Opening Rules",
+      "description": "Enhanced verification for demat account opening",
+      "affected_industries": ["fintech", "investment"],
+      "required_services": ["OCR", "Liveness", "Face Match"],
+      "severity": "high"
+    }
+  ]
+}
