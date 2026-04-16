@@ -7,6 +7,7 @@ import ProspectProfile from './pages/ProspectProfile';
 import Alerts from './pages/Alerts';
 import ClientIntelligence from './pages/ClientIntelligence';
 import ClientIntelligenceCompliance from './pages/ClientIntelligenceCompliance';
+import CompanyAnalysis from './pages/CompanyAnalysis';
 
 function App() {
   return (
@@ -17,6 +18,7 @@ function App() {
           <Route path="/search" element={<ProspectSearch />} />
           <Route path="/prospect/:id" element={<ProspectProfile />} />
           <Route path="/alerts" element={<Alerts />} />
+          <Route path="/analyze" element={<CompanyAnalysis />} />
           <Route path="/client-intelligence" element={<ClientIntelligenceCompliance />} />
           <Route path="/client-intelligence/health" element={<ClientIntelligence />} />
           <Route path="/saved" element={<Navigate to="/search" replace />} />
